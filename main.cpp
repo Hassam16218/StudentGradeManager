@@ -67,6 +67,7 @@ string ask(const string& label) {
 
 int main() {
     GradeBook book;
+    // Feature update: Student Grade Manager
 
     while (cin) {
         string choice = ask(
